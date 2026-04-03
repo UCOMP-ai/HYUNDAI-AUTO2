@@ -1,0 +1,71 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-purple: #8333E6;
+  --color-brand-purple-medium: #A369EC;
+  --color-brand-purple-light: #C29BF3;
+  --color-brand-purple-lighter: #E9DDF8;
+  --color-brand-purple-bg: #FAF5FF;
+
+  --color-action-blue: #1967FF;
+  --color-action-blue-light: #5A8FF6;
+  --color-action-blue-dark: #1347AF;
+  --color-action-teal: #00AFD5;
+  --color-action-teal-dark: #009ABC;
+
+  --color-status-error: #CE302C;
+  --color-status-error-light: #ED635E;
+  --color-status-error-dark: #A52516;
+
+  --color-text-primary: #111111;
+  --color-text-secondary: #242424;
+  --color-text-tertiary: #3B3B3B;
+  --color-text-quaternary: #545454;
+  --color-text-subtle: #6B6B6B;
+  --color-text-muted: #6F798B;
+  --color-text-disabled: #828282;
+  --color-text-placeholder: #949494;
+  --color-text-light: #B7B7B7;
+  --color-on-brand: #FFFFFF;
+
+  --color-bg-white: #FFFFFF;
+  --color-bg-gray-50: #FAFAFA;
+  --color-bg-gray-100: #F5F5F5;
+  --color-bg-gray-200: #F0F0F0;
+
+  --color-border-light: #DDDDDD;
+  --color-border-default: #D1D1D1;
+  --color-border-medium: #EBEBEB;
+
+  --font-sans: "Pretendard", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Utilities for Typography */
+.text-display { font-size: 28px; font-weight: 700; line-height: 42px; }
+.text-h1 { font-size: 24px; font-weight: 700; line-height: 36px; }
+.text-h2 { font-size: 20px; font-weight: 700; line-height: 30px; }
+.text-h3 { font-size: 18px; font-weight: 700; line-height: 26px; }
+.text-body-lg { font-size: 16px; font-weight: 400; line-height: 24px; }
+.text-body-lg-bold { font-size: 16px; font-weight: 700; line-height: 24px; }
+.text-body { font-size: 15px; font-weight: 400; line-height: 20px; }
+.text-body-bold { font-size: 15px; font-weight: 700; line-height: 22px; }
+.text-body-sm { font-size: 14px; font-weight: 400; line-height: 22px; }
+.text-body-sm-bold { font-size: 14px; font-weight: 700; line-height: 22px; }
+.text-caption { font-size: 12px; font-weight: 400; line-height: 18px; }
+.text-caption-bold { font-size: 12px; font-weight: 700; line-height: 18px; }
+.text-label { font-size: 11px; font-weight: 400; line-height: 16px; }
+
+/* Shadows */
+.shadow-xs { box-shadow: 0 1px 2px rgba(13, 14, 17, 0.10); }
+.shadow-sm { box-shadow: 0 1px 3px rgba(0, 0, 0, 0.10); }
+.shadow-md { box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.10); }
+.shadow-brand { box-shadow: 1px 1px 0 var(--color-brand-purple-lighter); }
